@@ -10,7 +10,7 @@ class NoParams(BaseModel):
 class ConnectParams(BaseModel):
     label: str = Field(default="", description="Friendly connection label, e.g. Primary ShipBob.")
     api_key: str = Field(description="Logistics API Key / Access Token")
-    base_url: str = Field(default="https://api.shipbob.com/1.0", description="ShipBob API base URL.")
+    base_url: str = Field(default="https://api.shipbob.com/2.0", description="ShipBob API base URL.")
 
 class ConnectionIdParams(BaseModel):
     connection_id: str = Field(default="", description="Connection identifier (empty uses active connection).")
